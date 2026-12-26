@@ -1,14 +1,14 @@
 {
   "apple": {
     "url": "https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications",
-    "lastFetched": "2026-12-25T10:37:58.084Z",
+    "lastFetched": "2026-12-26T10:04:07.332Z",
     "contentHash": "0c06eb0c70db6d0e5a2b981158c4b7654051a0d0e35066ee427d7cdd6c702915",
     "changedOn": "2026-12-12",
     "fetchError": null
   },
   "google": {
     "url": "https://support.google.com/googleplay/android-developer/answer/9866151",
-    "lastFetched": "2026-12-25T10:37:58.084Z",
+    "lastFetched": "2026-12-26T10:04:07.332Z",
     "contentHash": "7b182111b654d93821e4e9edb558ca963c58e8e66e66634a7403ebeb1e680b0e",
     "changedOn": "2026-11-28",
     "fetchError": null
